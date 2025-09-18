@@ -1,0 +1,432 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap'); 
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: "Fredoka", sans-serif;
+  font-weight: 500;
+}
+.containar{
+  height: 100vh;
+  width: 100%;
+  background-color:#fff;
+  text-transform: uppercase;
+}
+.nav{
+  height: 65px;
+  width: 100%;
+  background-color:#303292;
+  /* background-color:  #a3a9be; */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px;
+  box-shadow: -5px 2px 49px -13px rgba(0,0,0,0.75);
+  color: ;
+  padding-inline: 50px;
+}
+.nav img{
+  width: 9%;
+  padding-left: 25px;
+  padding: 18px;
+}
+.nav-ul{
+  width: 50%;
+  display: flex;
+  justify-content:space-evenly;
+  align-items: center;
+  color: #fff;
+}
+/* nav button */
+/* From Uiverse.io by SteveBloX */ 
+button {
+  width: 100px;
+  height: 40px;
+  border: 2px solid #315cfd;
+  border-radius: 40px;
+  transition: all 0.3s;
+  cursor: pointer;
+  background: white;
+  font-size: 13px;
+  font-weight: 550;
+  padding: 5px;
+  text-align: center;
+}
+
+button:hover {
+  background: #315cfd;
+  color: white;
+  font-size: 1.em;
+}
+.nav h4:hover{
+  background: #315cfd;
+  color: #fff;
+  cursor: pointer;
+}
+/* search tap start */
+/* From Uiverse.io by Vraj747 */ 
+.wave-group {
+  position: relative;
+}
+
+.wave-group .input {
+  font-size: 16px;
+  padding: 10px 10px 10px 5px;
+  display: block;
+  width: 150px;
+  border: none;
+  border-bottom: 1px solid #fff;
+  background: transparent;
+  cursor: pointer;
+}
+
+.wave-group .input:focus {
+  outline: none;
+  color: #fff;
+}
+
+.wave-group .label {
+  color: #fff;
+  font-size: 15px;
+  font-weight: normal;
+  position: absolute;
+  pointer-events: none;
+  left: 5px;
+  top: 10px;
+  display: flex;
+}
+
+.wave-group .label-char {
+  transition: 0.2s ease all;
+  transition-delay: calc(var(--index) * 0.05s);
+}
+
+.wave-group .input:focus ~ label .label-char,
+.wave-group .input:valid ~ label .label-char {
+  transform: translateY(-20px);
+  font-size: 14px;
+  color: #fff;
+}
+
+.wave-group .bar {
+  position: relative;
+  display: block;
+  width: 200px;
+}
+
+.wave-group .bar:before,
+.wave-group .bar:after {
+  content: "";
+  height: 2px;
+  width: 0;
+  bottom: 1px;
+  position: absolute;
+  background: #fff;
+  transition: 0.2s ease all;
+  -moz-transition: 0.2s ease all;
+  -webkit-transition: 0.2s ease all;
+}
+
+.wave-group .bar:before {
+  left: 50%;
+}
+
+.wave-group .bar:after {
+  right: 50%;
+}
+
+.wave-group .input:focus ~ .bar:before,
+.wave-group .input:focus ~ .bar:after {
+  width: 50%;
+}
+
+swiper-container {
+  width: 100%;
+  height: 500px;
+  background-color: #fff;
+  background-position: center;
+  background-size: cover;
+}
+
+swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  background-color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background-position: center;
+  background-size: cover;
+}
+
+.autoplay-progress {
+  position: absolute;
+  right: 16px;
+  bottom: 16px;
+  z-index: 10;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: var(--swiper-theme-color);
+}
+
+.autoplay-progress svg {
+  --progress: 0;
+  position: absolute;
+  left: 0;
+  top: 0px;
+  z-index: 10;
+  width: 100%;
+  height: 100%;
+  stroke-width: 4px;
+  stroke: var(--swiper-theme-color);
+  fill: none;
+  stroke-dashoffset: calc(125.6px * (1 - var(--progress)));
+  stroke-dasharray: 125.6;
+  transform: rotate(-90deg);
+}
+.myswiper swiper-slide:nth-child(1){
+  background-image: url(./imags/slide-1.jpg);
+  background-position: contain;
+  background-size: cover;
+  background-repeat: no-repeat;
+  object-fit: cover;
+  object-position: center;
+}
+.myswiper swiper-slide:nth-child(2){
+  background-image: url(./imags/slide-2.jpg);
+  background-position: contain;
+  background-size: cover;
+  background-repeat: no-repeat;
+  object-fit: cover;
+  object-position: center;
+}
+.myswiper swiper-slide:nth-child(3){
+  background-image: url(./imags/slide-3.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  object-fit: cover;
+  object-position: center;
+}
+.myswiper swiper-slide:nth-child(4){
+  background-image: url(./imags/slide-4.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  object-fit: cover;
+  object-position: center;
+}
+/* categories start */
+.category-wraper{
+  height: 500px;
+  width: 100%;
+  background-color:#fff;
+  text-align: center;
+  margin-top: 100px;
+  
+h1{
+  position: relative;
+  top: 25px;
+  font-size: 60px;
+  color: black;
+  font-weight: 500;
+}
+}
+.box{
+  height: 150px;
+  width: 150px;
+  border-radius: 30px 35px 40px 40px;
+  background-color:chocolate;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  border: 1px solid black;
+  text-align: center;
+  h2{
+    position: relative;
+    top: 170px;
+    font-weight: 900px;
+  }
+}
+.box-wrap{
+  height: 300px;
+  width: 100%;
+  background-color:#fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-items: center;
+  gap: 70px;
+}
+.box:nth-child(1):nth-child(1){
+  background-image: url(./imags/box-1new.png);
+  background-size: 220px;
+
+}
+.box:nth-child(2){
+  background-image: url(./imags/box-2new.png);
+  background-size: 120px;
+}
+.box:nth-child(3){
+  background-image: url(./imags/box-3new.png);
+  background-size: 120px;
+}
+.box:nth-child(4){
+  background-image: url(./imags/box-4new.png);
+  background-size: 120px;
+}
+.box:nth-child(5){
+  background-image: url(./imags/box-5new.png);
+  background-size: 120px;
+}
+.box:hover {
+backdrop-filter:filter 100px; 
+color: #2A7B9B;
+}
+
+ 
+/* jorni start */
+.text{
+  height:auto;
+  width: auto;
+  /* background-color: #f4e04d; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  h1{
+    border: 2px solid black;
+    border-radius: 20px;
+    background-color: #a3a9be;
+    width: 30%;
+    text-align: center;
+    padding: 40px;
+  }
+}
+.myswiper-1{
+  height: auto;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.mySwiper-2 {
+  width: 70%;
+  height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 25px;               
+}
+
+.swiper-slide-2 {
+  text-align: center;
+  font-size: 18px;
+  /* background: #fff; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 10px;
+  font-weight: 800;
+  background-color:  #a3a9be;
+  border-radius: 20px;
+}
+
+.swiper-slide-2 img {
+  display: block;
+  height: 55%;
+  width: 40%;
+  object-fit: cover;
+  border-radius: 25px;  
+}
+.swiper-slide-2:nth-child(3){
+padding: 35px;
+}
+/* footer section star */
+footer {
+  background-color: #f4e04d;
+  color: #222;
+  padding: 40px 20px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer-container h4 {
+  margin-bottom: 10px;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links a, .footer-social a {
+  color: #222;
+  text-decoration: none;
+}
+
+.footer-social a:hover, .footer-links a:hover {
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+  border-top: 1px solid #ccc;
+  padding-top: 10px;
+}
+.footer-wrap{
+  height: 300px;
+  width: 100%;
+  background-color:  #a3a9be;;
+  display: flex;
+  justify-content:space-evenly;
+  align-items: center;
+  border: 20px;
+  color:#fff;
+  gap: 10px;
+}
+.content-2{ 
+  display: flex;
+  /* align-items: center; */
+  flex-direction: column;
+  gap: 10px;
+img{
+  width: 100px;
+}
+h1{
+  font-size: 25px;
+  color: black;
+}
+p{
+  font-size: 15px;
+  color: #F0F0F5;
+}
+}
+.span-2{
+  height: auto;
+  background-color:red;
+
+hr{
+  color: red;
+  background-color: #f4e04d;
+}
+}
